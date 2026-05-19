@@ -1,0 +1,15 @@
+# 数据文件（太大，不上传）
+*.gz
+*.npy
+digits/
+letters/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
